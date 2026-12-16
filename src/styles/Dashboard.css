@@ -1,0 +1,897 @@
+
+/* =========================================
+   PARKFLOW - DASHBOARD DESIGN
+========================================= */
+
+.parkflow-layout {
+  display: flex;
+  width: 100%;
+  min-height: 100vh;
+  background: #f4f7f5;
+  color: #24372d;
+  font-family: 'Inter', sans-serif;
+}
+
+/* =========================================
+   SIDEBAR
+========================================= */
+
+.sidebar {
+  width: 255px;
+  min-width: 255px;
+  min-height: 100vh;
+  padding: 28px 18px 20px;
+  display: flex;
+  flex-direction: column;
+  background: #123d30;
+  color: #ffffff;
+}
+
+.sidebar-brand {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 0 10px 35px;
+}
+
+.sidebar-logo {
+  width: 43px;
+  height: 43px;
+  display: grid;
+  place-items: center;
+  border-radius: 12px;
+  background: #c8f45a;
+  color: #123d30;
+  font-size: 25px;
+  font-weight: 800;
+}
+
+.sidebar-brand h2 {
+  font-size: 21px;
+  font-weight: 800;
+}
+
+.sidebar-brand span {
+  display: block;
+  margin-top: 2px;
+  color: #b6d0c0;
+  font-size: 9px;
+  letter-spacing: 1.5px;
+}
+
+.sidebar-label {
+  padding: 0 12px;
+  margin-bottom: 13px;
+  color: #91b3a0;
+  font-size: 10px;
+  font-weight: 800;
+  letter-spacing: 1.4px;
+}
+
+.sidebar-nav {
+  display: flex;
+  flex-direction: column;
+  gap: 7px;
+}
+
+.nav-item {
+  width: 100%;
+  min-height: 46px;
+  padding: 0 13px;
+  display: flex;
+  align-items: center;
+  gap: 13px;
+  border: none;
+  border-radius: 9px;
+  background: transparent;
+  color: #d0e0d6;
+  text-align: left;
+  font-size: 12px;
+  font-weight: 600;
+  transition: 0.2s;
+}
+
+.nav-item:hover {
+  background: rgba(255,255,255,0.09);
+  color: #ffffff;
+}
+
+.nav-item.selected {
+  background: #c8f45a;
+  color: #123d30;
+  font-weight: 800;
+}
+
+.nav-icon {
+  width: 20px;
+  font-size: 18px;
+  text-align: center;
+}
+
+.nav-add {
+  margin-left: auto;
+  font-size: 19px;
+  font-weight: 800;
+}
+
+.sidebar-bottom {
+  margin-top: auto;
+}
+
+.sidebar-help {
+  padding: 17px;
+  margin: 25px 0 20px;
+  border: 1px solid rgba(255,255,255,0.13);
+  border-radius: 11px;
+  background: rgba(255,255,255,0.06);
+}
+
+.help-icon {
+  width: 25px;
+  height: 25px;
+  display: grid;
+  place-items: center;
+  margin-bottom: 10px;
+  border-radius: 50%;
+  background: #c8f45a;
+  color: #123d30;
+  font-weight: 800;
+}
+
+.sidebar-help strong {
+  font-size: 12px;
+}
+
+.sidebar-help p {
+  margin-top: 5px;
+  color: #b6cbbd;
+  font-size: 10px;
+  line-height: 1.6;
+}
+
+.sidebar-profile {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 15px 5px 0;
+  border-top: 1px solid rgba(255,255,255,0.15);
+}
+
+.profile-avatar {
+  width: 36px;
+  height: 36px;
+  flex-shrink: 0;
+  display: grid;
+  place-items: center;
+  border-radius: 50%;
+  background: #d9e9d9;
+  color: #123d30;
+  font-weight: 800;
+}
+
+.profile-info {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+}
+
+.profile-info strong {
+  font-size: 11px;
+}
+
+.profile-info span {
+  color: #b6cbbd;
+  font-size: 9px;
+}
+
+.profile-menu {
+  padding: 5px;
+  border: none;
+  background: transparent;
+  color: white;
+  font-size: 20px;
+  cursor: pointer;
+}
+
+/* =========================================
+   MAIN DASHBOARD
+========================================= */
+
+.dashboard-main {
+  flex: 1;
+  min-width: 0;
+}
+
+.topbar {
+  min-height: 75px;
+  padding: 0 32px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  border-bottom: 1px solid #e8eee9;
+  background: #ffffff;
+}
+
+.breadcrumb {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  color: #929e96;
+  font-size: 11px;
+}
+
+.breadcrumb strong {
+  color: #123d30;
+}
+
+.topbar-actions {
+  display: flex;
+  align-items: center;
+  gap: 24px;
+}
+
+.notification-button {
+  position: relative;
+  width: 35px;
+  height: 35px;
+  border-radius: 50%;
+  background: #f3f7f3;
+  color: #123d30;
+  font-size: 18px;
+}
+
+.notification-button span {
+  position: absolute;
+  top: 7px;
+  right: 7px;
+  width: 7px;
+  height: 7px;
+  border: 1px solid white;
+  border-radius: 50%;
+  background: #e45b48;
+}
+
+.topbar-user {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.topbar-user strong,
+.topbar-user span {
+  display: block;
+}
+
+.topbar-user strong {
+  color: #24372d;
+  font-size: 11px;
+}
+
+.topbar-user span {
+  color: #929e96;
+  font-size: 9px;
+}
+
+/* =========================================
+   DASHBOARD CONTENT
+========================================= */
+
+.dashboard-content-area {
+  width: 100%;
+  max-width: 1600px;
+  margin: 0 auto;
+  padding: 30px;
+}
+
+.dashboard-welcome {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 15px;
+  margin-bottom: 27px;
+}
+
+.welcome-tag {
+  color: #29945b;
+  font-size: 10px;
+  font-weight: 800;
+  letter-spacing: 1.7px;
+}
+
+.dashboard-welcome h1 {
+  margin: 8px 0 6px;
+  color: #123d30;
+  font-size: clamp(21px, 2.2vw, 28px);
+  font-weight: 800;
+}
+
+.dashboard-welcome h1 span {
+  color: #b4d94a;
+}
+
+.dashboard-welcome p {
+  color: #849188;
+  font-size: 12px;
+}
+
+.welcome-date {
+  padding: 10px 15px;
+  border: 1px solid #dcece0;
+  border-radius: 25px;
+  background: #f1faf3;
+  color: #23804a;
+  font-size: 10px;
+  font-weight: 700;
+}
+
+.welcome-date span {
+  margin-right: 5px;
+  color: #20a45a;
+}
+
+/* =========================================
+   STATISTICS CARDS
+========================================= */
+
+.stats-grid {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 17px;
+  margin-bottom: 23px;
+}
+
+.stat-card {
+  min-height: 145px;
+  padding: 20px;
+  display: flex;
+  align-items: flex-start;
+  gap: 13px;
+  border: 1px solid #e7ede8;
+  border-radius: 13px;
+  background: #ffffff;
+  box-shadow: 0 3px 12px rgba(18,61,48,0.035);
+}
+
+.stat-icon {
+  width: 39px;
+  height: 39px;
+  flex-shrink: 0;
+  display: grid;
+  place-items: center;
+  border-radius: 11px;
+  font-size: 19px;
+  font-weight: 800;
+}
+
+.total-icon {
+  background: #edf0ff;
+  color: #5068c9;
+}
+
+.available-icon {
+  background: #e6f8eb;
+  color: #219653;
+}
+
+.occupied-icon {
+  background: #fff0e7;
+  color: #e18a45;
+}
+
+.sessions-icon {
+  background: #f0ecff;
+  color: #8060c8;
+}
+
+.stat-info {
+  min-width: 0;
+}
+
+.stat-info span {
+  display: block;
+  margin: 3px 0 12px;
+  color: #77847b;
+  font-size: 10px;
+  font-weight: 600;
+}
+
+.stat-info h2 {
+  color: #123d30;
+  font-size: 28px;
+  line-height: 1.2;
+  font-weight: 800;
+}
+
+.stat-info small {
+  display: block;
+  margin-top: 8px;
+  color: #9aa69e;
+  font-size: 10px;
+}
+
+/* =========================================
+   PARKING OVERVIEW
+========================================= */
+
+.parking-panel,
+.activity-panel {
+  padding: 23px;
+  margin-bottom: 22px;
+  border: 1px solid #e7ede8;
+  border-radius: 14px;
+  background: #ffffff;
+  box-shadow: 0 3px 12px rgba(18,61,48,0.035);
+}
+
+.panel-heading {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 15px;
+}
+
+.panel-heading h2,
+.activity-heading h2 {
+  color: #123d30;
+  font-size: 16px;
+  font-weight: 800;
+}
+
+.panel-heading p,
+.activity-heading p {
+  margin-top: 5px;
+  color: #929e96;
+  font-size: 11px;
+}
+
+.occupancy-info {
+  display: flex;
+  align-items: baseline;
+  gap: 5px;
+}
+
+.occupancy-info strong {
+  color: #123d30;
+  font-size: 21px;
+  font-weight: 800;
+}
+
+.occupancy-info span {
+  color: #849188;
+  font-size: 10px;
+}
+
+.occupancy-progress {
+  width: 100%;
+  height: 7px;
+  margin-top: 16px;
+  overflow: hidden;
+  border-radius: 20px;
+  background: #edf2ee;
+}
+
+.occupancy-progress-fill {
+  height: 100%;
+  border-radius: 20px;
+  background: #20a45a;
+  transition: width 0.3s ease;
+}
+
+.parking-toolbar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 15px;
+  margin: 20px 0;
+}
+
+.parking-legend {
+  display: flex;
+  align-items: center;
+  gap: 18px;
+}
+
+.parking-legend span {
+  display: flex;
+  align-items: center;
+  gap: 7px;
+  color: #64736a;
+  font-size: 11px;
+}
+
+.parking-legend i {
+  width: 10px;
+  height: 10px;
+  display: inline-block;
+  border-radius: 50%;
+}
+
+.legend-available {
+  background: #20a45a;
+}
+
+.legend-occupied {
+  background: #e45b48;
+}
+
+/* =========================================
+   FILTER BUTTONS
+========================================= */
+
+.parking-filters {
+  display: flex;
+  align-items: center;
+  gap: 7px;
+  padding: 5px;
+  border-radius: 9px;
+  background: #f0f6f1;
+}
+
+.parking-filters button {
+  min-height: 34px;
+  padding: 0 15px;
+  border: 1px solid transparent;
+  border-radius: 7px;
+  background: transparent;
+  color: #53665a;
+  font-size: 11px;
+  font-weight: 700;
+  cursor: pointer;
+  transition: 0.2s;
+}
+
+.parking-filters button:hover:not(.active-filter) {
+  background: #dceee1;
+  color: #123d30;
+}
+
+.parking-filters button.active-filter {
+  border-color: #123d30;
+  background: #123d30;
+  color: #ffffff;
+  box-shadow: 0 2px 6px rgba(18,61,48,0.15);
+}
+
+/* =========================================
+   PARKING SLOT CARDS
+========================================= */
+
+.parking-slots-grid {
+  display: grid;
+  grid-template-columns: repeat(6, minmax(0, 1fr));
+  gap: 13px;
+  margin-top: 15px;
+}
+
+.parking-slot {
+  min-width: 0;
+  min-height: 112px;
+  padding: 14px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  gap: 8px;
+  border: 1px solid;
+  border-radius: 11px;
+  transition: 0.2s;
+}
+
+.parking-slot.available {
+  border-color: #b8e4c4;
+  background: #eaf8ee;
+}
+
+.parking-slot.occupied {
+  border-color: #f0c1b8;
+  background: #fff0ed;
+}
+
+.parking-slot.available:hover {
+  border-color: #20a45a;
+  transform: translateY(-2px);
+}
+
+.parking-slot.occupied:hover {
+  border-color: #e45b48;
+  transform: translateY(-2px);
+}
+
+.slot-top {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.slot-top strong {
+  color: #203b2d;
+  font-size: 13px;
+  font-weight: 800;
+}
+
+.slot-indicator {
+  width: 9px;
+  height: 9px;
+  flex-shrink: 0;
+  border-radius: 50%;
+}
+
+.parking-slot.available .slot-indicator {
+  background: #20a45a;
+}
+
+.parking-slot.occupied .slot-indicator {
+  background: #e45b48;
+}
+
+.slot-status {
+  font-size: 11px;
+  font-weight: 700;
+}
+
+.parking-slot.available .slot-status {
+  color: #168344;
+}
+
+.parking-slot.occupied .slot-status {
+  color: #cf4939;
+}
+
+.slot-vehicle {
+  color: #64736a;
+  font-size: 10px;
+  font-weight: 600;
+}
+
+.empty-slots {
+  grid-column: 1 / -1;
+  padding: 25px;
+  color: #849188;
+  text-align: center;
+  font-size: 12px;
+}
+
+.parking-panel-footer {
+  display: flex;
+  justify-content: space-between;
+  gap: 12px;
+  margin-top: 20px;
+  padding-top: 15px;
+  border-top: 1px solid #edf1ed;
+  color: #52645a;
+  font-size: 11px;
+  font-weight: 600;
+}
+
+/* =========================================
+   RECENT PARKING ACTIVITY
+========================================= */
+
+.activity-heading {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 12px;
+  margin-bottom: 20px;
+}
+
+.activity-count {
+  padding: 7px 12px;
+  border-radius: 20px;
+  background: #edf8ef;
+  color: #23804a;
+  font-size: 10px;
+  font-weight: 700;
+}
+
+.activity-table-wrapper {
+  width: 100%;
+  overflow-x: auto;
+}
+
+.activity-table {
+  width: 100%;
+  min-width: 650px;
+  border-collapse: collapse;
+  text-align: left;
+}
+
+.activity-table th {
+  padding: 14px 12px;
+  background: #f5f8f5;
+  color: #849188;
+  font-size: 10px;
+  font-weight: 800;
+  white-space: nowrap;
+}
+
+.activity-table td {
+  padding: 15px 12px;
+  border-bottom: 1px solid #edf1ed;
+  color: #69776e;
+  font-size: 10px;
+  white-space: nowrap;
+}
+
+.activity-table tbody tr:hover {
+  background: #f9fbf9;
+}
+
+.activity-table td strong {
+  color: #123d30;
+  font-size: 10px;
+}
+
+.session-status {
+  display: inline-block;
+  padding: 5px 10px;
+  border-radius: 20px;
+  font-size: 9px;
+  font-weight: 700;
+}
+
+.status-active {
+  background: #e7f8ed;
+  color: #168344;
+}
+
+.status-completed {
+  background: #f0f1f2;
+  color: #68736c;
+}
+
+.empty-activity {
+  padding: 30px !important;
+  text-align: center;
+  color: #929e96 !important;
+}
+
+/* =========================================
+   FOOTER
+========================================= */
+
+.dashboard-footer {
+  display: flex;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 10px;
+  padding: 8px 2px 15px;
+  color: #9aa69e;
+  font-size: 9px;
+}
+
+/* =========================================
+   RESPONSIVE DESIGN
+========================================= */
+
+@media (max-width: 1100px) {
+  .sidebar {
+    width: 220px;
+    min-width: 220px;
+  }
+
+  .dashboard-content-area {
+    padding: 23px;
+  }
+
+  .stats-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .parking-slots-grid {
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 750px) {
+  .parkflow-layout {
+    flex-direction: column;
+  }
+
+  .sidebar {
+    width: 100%;
+    min-width: 0;
+    min-height: auto;
+    padding: 15px;
+  }
+
+  .sidebar-brand {
+    padding-bottom: 15px;
+  }
+
+  .sidebar-label,
+  .sidebar-bottom,
+  .sidebar-help {
+    display: none;
+  }
+
+  .sidebar-nav {
+    flex-direction: row;
+    overflow-x: auto;
+    padding-bottom: 5px;
+  }
+
+  .nav-item {
+    width: auto;
+    min-width: max-content;
+    padding: 10px;
+  }
+
+  .topbar {
+    min-height: 60px;
+    padding: 0 17px;
+  }
+
+  .dashboard-content-area {
+    padding: 18px;
+  }
+
+  .parking-slots-grid {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 480px) {
+  .stats-grid {
+    grid-template-columns: 1fr 1fr;
+    gap: 10px;
+  }
+
+  .stat-card {
+    min-height: 125px;
+    padding: 12px;
+    flex-direction: column;
+    gap: 8px;
+  }
+
+  .stat-info h2 {
+    font-size: 23px;
+  }
+
+  .dashboard-welcome h1 {
+    font-size: 21px;
+  }
+
+  .parking-panel,
+  .activity-panel {
+    padding: 15px;
+  }
+
+  .parking-slots-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 9px;
+  }
+
+  .parking-slot {
+    min-height: 100px;
+    padding: 11px;
+  }
+
+  .parking-toolbar {
+    align-items: flex-start;
+    flex-direction: column;
+  }
+
+  .parking-filters {
+    width: 100%;
+  }
+
+  .parking-filters button {
+    flex: 1;
+    padding: 0 8px;
+  }
+
+  .parking-panel-footer {
+    flex-direction: column;
+  }
+
+  .topbar-actions {
+    gap: 10px;
+  }
+
+  .dashboard-footer {
+    flex-direction: column;
+  }
+}
